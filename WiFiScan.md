@@ -26,3 +26,15 @@ or
 ```
 # ./client/py-scanner/startscan.sh
 ```
+
+### Setup and Installation
+Quick installation for Raspberry Pi 3 just run these code as root:
+```
+# ./client/setup.sh
+```
+The script above will do the following job:
+* Update and Install wget, unzip, python-pip, python-elasticsearch
+* Copying wpa_supplicant configuration to local
+* Setup hostname with cpu id and mac address of wlan0
+* Setup Consul for arm
+* Setup systemd wifiscan
